@@ -1,6 +1,10 @@
 # fitness
 one step toward for my best future...!!
-https://images.openai.com/static-rsc-4/yG2VXrj6rNh9bz6c-nS4JvFkJQiiR-HaAfEQVlg8rxwoilqC7h575XyWNlZzGkP-1DY5fTKjaWaEQJ0e6l01lFcgZKPJuMdNv_1-JJtRWELOvoXRU6Ll6OqMJ4Hx3jQvAEkXpPwq6kCWoMePjza8Es2koSITPAdcdOcgga159_drQuIFQh1va4jmUmgQnjgC?purpose=fullsize
+<img width="2048" height="1311" alt="image" src="https://github.com/user-attachments/assets/9b06c06b-61a3-4184-8b0a-88ec29827787" />  
+<img width="1024" height="682" alt="image" src="https://github.com/user-attachments/assets/c1ab1e42-b1c6-4cfe-8485-ee1c8efe7e6f" />
+
+
+
 
 BECOMING MY BEST SELF
 Healthy Body. Peaceful Mind. Radiant Soul.
